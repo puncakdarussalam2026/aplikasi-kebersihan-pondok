@@ -1,0 +1,138 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #bff5f0;
+  margin: 0;
+  padding: 20px;
+  color: #14532d;
+}
+
+.container {
+  max-width: 850px;
+  margin: auto;
+}
+
+header {
+  background: #0069c7;
+  color: white;
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+}
+
+header h1 {
+  margin: 0 0 10px;
+}
+
+header p {
+  margin-bottom: 0;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.stat {
+  background: white;
+  padding: 18px;
+  border-radius: 12px;
+  border-left: 5px solid;
+  box-shadow: 0 2px 8px #0001;
+}
+
+.stat h3 {
+  font-size: 30px;
+  margin: 0;
+}
+
+.stat p {
+  margin-bottom: 0;
+}
+
+.bersih {
+  border-color: #16a34a;
+}
+
+.cukup {
+  border-color: #eab308;
+}
+
+.kotor {
+  border-color: #dc2626;
+}
+
+.total {
+  border-color: #2563eb;
+}
+
+.card {
+  background: white;
+  padding: 22px;
+  margin-bottom: 20px;
+  border-radius: 15px;
+  box-shadow: 0 2px 8px #0001;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+input, select {
+  width: 100%;
+  padding: 13px;
+  margin-top: 7px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 18px;
+  background: #0096c7;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #166534;
+}
+
+.record {
+  padding: 14px;
+  margin-top: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.record p {
+  margin-bottom: 5px;
+}
+
+footer {
+  text-align: center;
+  color: #777;
+  padding: 15px;
+}
+
+@media (max-width: 450px) {
+  body {
+    padding: 12px;
+  }
+
+  header {
+    padding: 18px;
+  }
+}
