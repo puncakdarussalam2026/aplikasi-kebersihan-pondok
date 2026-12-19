@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard Kebersihan Pondok</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <h1> Kebersihan Pondok</h1>
+    <p>Sistem Informasi Kebersihan Pondok Pesantren Puncak Darussalam</p>
+  </header>
+
+  <h2>Dashboard Admin</h2>
+
+  <div class="stats">
+    <div class="stat bersih">
+      <h3 id="totalBersih">0</h3>
+      <p>Bersih</p>
+    </div>
+
+    <div class="stat cukup">
+      <h3 id="totalCukup">0</h3>
+      <p>Cukup Bersih</p>
+    </div>
+
+    <div class="stat kotor">
+      <h3 id="totalKotor">0</h3>
+      <p>Kotor</p>
+    </div>
+
+    <div class="stat total">
+      <h3 id="totalCatatan">0</h3>
+      <p>Total Catatan</p>
+    </div>
+  </div>
+
+<div class="card">
+  <h2>🏠 Data Kamar</h2>
+
+  <label>Nama Kamar Baru</label>
+  <input
+    id="namaKamar"
+    placeholder="Contoh: Kamar A1"
+  >
+
+  <button onclick="tambahKamar()">
+    + Tambah Kamar
+  </button>
+
+  <h3>Daftar Kamar</h3>
+  <div id="daftarKamar"></div>
+</div>
+
+  <div class="card">
+    <h2> Catat Kebersihan</h2>
+
+    <form id="formKebersihan">
+      <label>Nama kamar / area</label>
+     <select id="area">
+  <option value="">Pilih Kamar</option>
+</select> 
+
+      <label>Status kebersihan</label>
+      <select id="status">
+        <option value="Bersih">Bersih</option>
+        <option value="Cukup Bersih">Cukup Bersih</option>
+        <option value="Kotor">Kotor</option>
+      </select>
+
+      <label>Nama pemeriksa</label>
+      <input id="petugas" placeholder="Nama pemeriksa" required>
+
+      <button type="submit">+ Simpan Catatan</button>
+    </form>
+  </div>
+
+  <div class="card">
+    <h2> Riwayat Kebersihan</h2>
+    <div id="riwayat"></div>
+  </div>
+
+  <footer>
+    <p>© 2026 Sistem Kebersihan Pondok</p>
+  </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
